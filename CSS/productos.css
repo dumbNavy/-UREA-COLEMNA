@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    font-family: 'Poppins', sans-serif;
+}
+.productos{
+    text-align: center;
+}
+.container-prod{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+.card-prod{
+    background-color: #ffffff;
+    border-radius: 5px;
+    padding: 30px;
+    width: 450px;
+    text-align: justify;
+    border: #cf9100 4px solid;
+    letter-spacing: 2px;
+}
+.img{
+    filter: brightness(0.3);
+    width: 100%;
+    display: block;
+    z-index: 1;
+    height: 650px;
+}       
+h1{
+    font-size: 70px;
+    color: #cf9100;
+    padding-bottom: 30px;
+}
+
+.card-prod img{
+    width: 100%;
+    padding-top: 30px;
+}
+.card-prod h2{
+    text-align: center;
+    color: #cf9100;
+}
+.card-prod h3{
+    text-align: center;
+    padding: 10px;
+}
